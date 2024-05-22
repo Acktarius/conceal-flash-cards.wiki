@@ -8,7 +8,7 @@ Connectivity is not required which turns this app in an "on-the-go-Conceal.Netwo
 
 
 ## To install
-* refer to readme file
+* refer to [readme](https://github.com/Acktarius/conceal-flash-cards#) file
 * or watch this short video https://youtube.com/shorts/zH4XBaYErEU
 
 
